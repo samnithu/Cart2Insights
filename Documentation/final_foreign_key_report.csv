@@ -1,0 +1,11 @@
+Child_Table,Foreign_Key,Parent_Table,Unmatched_Count,Null_Count,Status
+orders,customer_id,customers,0,0,PASS
+order_items,order_id,orders,0,0,PASS
+order_items,product_id,products,0,0,PASS
+order_items,seller_id,sellers,0,0,PASS
+order_payments,order_id,orders,0,0,PASS
+order_reviews,order_id,orders,0,0,PASS
+products,product_category_name,category_translation,0,610,PASS
+customers,customer_zip_code_prefix,zip_lookup,0,0,PASS
+sellers,seller_zip_code_prefix,zip_lookup,0,0,PASS
+geolocation,geolocation_zip_code_prefix,zip_lookup,0,0,PASS

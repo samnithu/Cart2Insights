@@ -1,0 +1,4 @@
+Test,Sample_Size,Test_Statistic,P_Value,Assumptions_OK,Decision,Business_Insight,P_Value_Display
+Independent Welch T-test (one-sided),92747,-99.92076722323556,0.0,True,Reject H0,Delayed orders have significantly lower mean ratings in the analyzed sample; prioritize delivery reliability.,< 1e-300 (numerical underflow)
+Welch's One-Way ANOVA,90634,99.04378273775012,0.0,True,Reject H0,At least one analyzed category has a different mean order value; investigate category-specific pricing and promotions.,< 1e-300 (numerical underflow)
+Chi-Square: Grouped outcomes: Delivered vs Not Delivered,96093,32.41550451233879,4.277653297059658e-07,True,Reject H0,Payment method is associated with the analyzed order outcomes; investigate payment and fulfillment patterns.,4.27765e-07

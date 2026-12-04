@@ -1,0 +1,60 @@
+# Datasets and local data extracts (keep documentation CSV reports outside data/)
+/data/
+/Data/
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.dump
+*.bak
+/dumps/
+/backups/
+/exports/
+
+# Database credentials and local secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+credentials.json
+credentials.ini
+*.pem
+*.key
+.my.cnf
+
+# Python caches and test/build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Notebook checkpoints and local editor settings
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Logs and operating-system files
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep notebooks, source files, SQL schema/query scripts, Markdown documentation,
+# safe aggregate validation reports and sanitized screenshots under version control.
+# Review outputs and staged files manually: ignore rules cannot remove prior commits.

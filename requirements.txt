@@ -1,0 +1,16 @@
+# Cart2Insights: notebooks, MySQL integration, statistical analysis and dashboard.
+# Install in the Python environment used by VS Code/Jupyter and Streamlit.
+# These are dependency requirements, not a machine-specific version lockfile.
+pandas>=2.0
+numpy
+matplotlib
+scipy>=1.9
+statsmodels>=0.14
+SQLAlchemy>=2.0
+PyMySQL
+cryptography
+streamlit
+plotly
+ipython
+ipykernel
+jupyter

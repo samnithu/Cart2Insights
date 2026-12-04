@@ -1,0 +1,53 @@
+Table,Column,Data_Type,Expected_Type,Description
+customers,customer_id,str,string,Customer record identifier
+customers,customer_unique_id,str,string,Unique customer identifier across purchases
+customers,customer_zip_code_prefix,int64,string,Customer postal code prefix
+customers,customer_city,str,string,Customer city
+customers,customer_state,str,string,Customer state
+orders,order_id,str,string,Order identifier
+orders,customer_id,str,string,Customer record identifier
+orders,order_status,str,string,Current status of the order
+orders,order_purchase_timestamp,str,datetime,Date and time of purchase
+orders,order_approved_at,str,datetime,Date and time of order approval
+orders,order_delivered_carrier_date,str,datetime,Date handed over to delivery carrier
+orders,order_delivered_customer_date,str,datetime,Actual customer delivery date
+orders,order_estimated_delivery_date,str,datetime,Estimated customer delivery date
+order_items,order_id,str,string,Order identifier
+order_items,order_item_id,int64,integer,Item sequence number within an order
+order_items,product_id,str,string,Product identifier
+order_items,seller_id,str,string,Seller identifier
+order_items,shipping_limit_date,str,datetime,Deadline for shipping the item
+order_items,price,float64,decimal,Product selling price
+order_items,freight_value,float64,decimal,Shipping charge
+order_payments,order_id,str,string,Order identifier
+order_payments,payment_sequential,int64,integer,Payment sequence within an order
+order_payments,payment_type,str,string,Payment method used
+order_payments,payment_installments,int64,integer,Number of payment installments
+order_payments,payment_value,float64,decimal,Payment amount
+order_reviews,review_id,str,string,Review identifier
+order_reviews,order_id,str,string,Order identifier
+order_reviews,review_score,int64,integer,Customer rating from 1 to 5
+order_reviews,review_comment_title,str,string,Title of customer review
+order_reviews,review_comment_message,str,string,Customer review message
+order_reviews,review_creation_date,str,datetime,Date review was created
+order_reviews,review_answer_timestamp,str,datetime,Date and time customer answered review
+products,product_id,str,string,Product identifier
+products,product_category_name,str,string,Product category in Portuguese
+products,product_name_lenght,float64,integer,Length of product name
+products,product_description_lenght,float64,integer,Length of product description
+products,product_photos_qty,float64,integer,Number of product photos
+products,product_weight_g,float64,integer,Product weight in grams
+products,product_length_cm,float64,integer,Product length in centimeters
+products,product_height_cm,float64,decimal,Product height in centimeters
+products,product_width_cm,float64,decimal,Product width in centimeters
+sellers,seller_id,str,string,Seller identifier
+sellers,seller_zip_code_prefix,int64,string,Seller postal code prefix
+sellers,seller_city,str,string,Seller city
+sellers,seller_state,str,string,Seller state
+geolocation,geolocation_zip_code_prefix,int64,string,Location postal code prefix
+geolocation,geolocation_lat,float64,decimal,Latitude coordinate
+geolocation,geolocation_lng,float64,decimal,Longitude coordinate
+geolocation,geolocation_city,str,string,Location city
+geolocation,geolocation_state,str,string,Location state
+category_translation,product_category_name,str,string,Product category in Portuguese
+category_translation,product_category_name_english,str,string,English product category name

@@ -1,0 +1,25 @@
+Cart2Insights — Step 10
+
+Copy the four Python files into your existing Cart2Insights/streamlit folder.
+Copy sql/03_business_queries.sql into your existing Cart2Insights/sql folder.
+Keep the existing database and feature engineering views. Do not recreate tables.
+
+From a VS Code terminal in the Cart2Insights project root, run:
+    python -m pip install -r requirements_dashboard.txt
+    python -m streamlit run streamlit/app.py
+
+Enter your local MySQL password in the sidebar. Default host localhost, port
+3306, user root, database cart2insights. Use your existing local account.
+Choose a date range and state; navigate through all six dashboard sections.
+
+The SQL script uses MySQL session variables for the same filters. Run it in
+Workbench if you want to inspect the queries separately. It is read-only.
+
+Definitions: order value includes item price and freight, revenue uses
+only delivered orders; seller revenue is product value only. The overview
+order/customer counts include all statuses. Seller ratings are order-level
+proxies, not direct seller ratings. Review categories attribute an order
+once to each category; totals across categories need not be unique orders.
+
+No raw data or passwords are included. Requirements are not version pinned;
+merge them into your final requirements.txt without deleting existing packages.

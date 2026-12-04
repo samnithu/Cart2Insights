@@ -1,0 +1,11 @@
+Table,Primary_Key,Duplicate_Keys,Null_Keys,Status
+customers,customer_id,0,0,PASS
+orders,order_id,0,0,PASS
+order_items,"order_id, order_item_id",0,0,PASS
+order_payments,"order_id, payment_sequential",0,0,PASS
+order_reviews,"review_id, order_id",0,0,PASS
+products,product_id,0,0,PASS
+sellers,seller_id,0,0,PASS
+geolocation,geolocation_id,0,0,PASS
+category_translation,product_category_name,0,0,PASS
+zip_lookup,zip_code_prefix,0,0,PASS
