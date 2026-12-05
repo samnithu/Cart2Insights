@@ -1,6 +1,6 @@
 # Cart2Insights — Decoding E-Commerce Performance
 
-**GUVI Capstone Project | E-Commerce & Retail Analytics**
+**E-Commerce & Retail Analytics**
 
 An end-to-end e-commerce analytics project using Python, Pandas, MySQL, statistical hypothesis testing and an interactive Streamlit dashboard. The project converts related order, product, customer, seller, payment, delivery and review records into business metrics and actionable recommendations.
 
@@ -28,7 +28,7 @@ E-commerce information is distributed across multiple related datasets, making i
 
 ## 3. Dataset and database design
 
-Source: the Cart2Insights dataset provided by GUVI (Olist Brazilian e-commerce data). Obtain the nine original CSV files from the course's dataset link and keep them locally in `data/raw/`. The original dataset and cleaned CSV files are intentionally excluded from version control. Monetary values are in Brazilian reais (BRL/R$).
+Source: the Cart2Insights dataset provided by  (Olist Brazilian e-commerce data). Obtain the nine original CSV files from the course's dataset link and keep them locally in `data/raw/`. The original dataset and cleaned CSV files are intentionally excluded from version control. Monetary values are in Brazilian reais (BRL/R$).
 
 | Original dataset | Raw rows | Cleaned SQL rows |
 | --- | ---: | ---: |
