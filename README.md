@@ -63,7 +63,7 @@ The original nine datasets were normalized into ten SQL tables, with an addition
 
 `customer_unique_id` identifies repeat customers across different order-specific customer IDs. The revised schema preserves the original order, customer and seller records. The ER diagram and data dictionaries belong in `Documentation/`.
 
-## 4. Methodology — GUVI project workflow
+## 4. Methodology —  project workflow
 
 | Step | Implementation |
 | --- | --- |
